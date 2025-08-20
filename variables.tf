@@ -11,7 +11,7 @@ variable "NETLIFY_TEAM_SLUG" {
 
 variable "NETLIFY_PROJECT_NAME" {
   type        = string
-  description = "Name of the project on Netlify. A random string suffix will be appended to it to form the website URL"
+  description = "The name you want the project to appear as on Netlify. A random string suffix will be appended to it to form the website URL"
   default     = "ibadan-hug-nlfy-tf"
 }
 
@@ -33,5 +33,5 @@ variable "GITHUB_REPO" {
 
 variable "GITHUB_REPO_BRANCH" {
   type        = string
-  description = "GitHub repo branch for GITHUB_REPO"
+  description = "GitHub repo branch for deploy in GITHUB_REPO"
 }
