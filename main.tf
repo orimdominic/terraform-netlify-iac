@@ -83,7 +83,7 @@ resource "netlify_site" "main" {
   name = "${var.NETLIFY_PROJECT_NAME}-${random_string.site_name_suffix.result}"
 
   repo {
-    repo_branch   = "main"
+    repo_branch   = var.GITHUB_REPO_BRANCH
     deploy_key_id = netlify_deploy_key.key.id
     provider      = "github"
     repo_path     = "${var.GITHUB_USERNAME}/${var.GITHUB_REPO}"

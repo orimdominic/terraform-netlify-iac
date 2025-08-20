@@ -30,3 +30,8 @@ variable "GITHUB_REPO" {
   type        = string
   description = "GitHub repo name for the project as named on GitHub. GitHUb account must be for GITHUB_USERNAME"
 }
+
+variable "GITHUB_REPO_BRANCH" {
+  type        = string
+  description = "GitHub repo branch for GITHUB_REPO"
+}
