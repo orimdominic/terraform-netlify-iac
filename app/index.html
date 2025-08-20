@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    article {
+      max-width: 75ch;
+    }
+
+    #randomised_content {
+      background-color: gold;
+    }
+  </style>
+  <title>Terraform x Netlify (IaaC)</title>
+</head>
+
+<body id="app">
+  <article>
+    <h1 id="title">Terraform x Netlify (IaaC)</h1>
+    <p>HashiCorp enables orgs to provision, secure, connect and run any 
+      infrastructure for any application. DevOps engineers use the HashiCorp 
+      product suite of Vagrant, Packer, Terraform, Vault, Nomad, Consul, 
+      Boundary, and Waypoint on a daily basis.
+    </p>
+  </article>
+
+  <article>
+    <h2>Randomised Content</h2>
+    <p>The randomised content for the website is found in the golden paragraph below. 
+      It is supposed to show a new string of 100 characters generated 
+      from each new deployment. If you don't see it, trigger a new deploy 
+      on Netlify and refresh this page after deployment is complete.
+    </p>
+    <p id="randomised_content"></p>
+  </article>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
