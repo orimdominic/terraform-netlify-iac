@@ -21,11 +21,6 @@ resource "random_string" "title" {
   special = false
 }
 
-provider "netlify" {
-  token             = var.NETLIFY_TOKEN
-  default_team_slug = var.NETLIFY_TEAM_SLUG
-}
-
 data "netlify_team" "team" {
   provider = netlify
 }
@@ -71,11 +66,6 @@ resource "netlify_deploy_key" "key" {
   provider = netlify
 }
 
-provider "aegirhealth-netlify" {
-  token = var.NETLIFY_TOKEN
-}
-
-
 # Define your site
 resource "netlify_site" "main" {
   provider = aegirhealth-netlify
@@ -90,11 +80,6 @@ resource "netlify_site" "main" {
     command       = "cd app && npm install && npm run build"
     dir           = "app/dist"
   }
-}
-
-provider "github" {
-  token = var.GITHUB_TOKEN
-  owner = var.GITHUB_USERNAME
 }
 
 resource "github_repository_deploy_key" "netlify" {
